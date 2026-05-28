@@ -1,0 +1,109 @@
+{
+    "key": "group_apd_estadisticas",
+    "title": "Estadísticas de Campaña",
+    "fields": [
+        {
+            "key": "field_apd_estadisticas",
+            "label": "Estadísticas",
+            "name": "estadisticas",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Añadir estadística",
+            "sub_fields": [
+                {
+                    "key": "field_apd_numero",
+                    "label": "Número",
+                    "name": "numero",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "30",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "+4.000 niños\/año",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_apd_estadisticas"
+                },
+                {
+                    "key": "field_apd_descripcion",
+                    "label": "Descripción",
+                    "name": "descripcion",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "rows": 2,
+                    "new_lines": "",
+                    "parent_repeater": "field_apd_estadisticas"
+                },
+                {
+                    "key": "field_apd_color_acento",
+                    "label": "Color acento",
+                    "name": "color_acento",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Opcional. Por defecto #D50032.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "20",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#D50032",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "parent_repeater": "field_apd_estadisticas"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1716829200
+}

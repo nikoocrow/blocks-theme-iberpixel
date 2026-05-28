@@ -1,0 +1,4 @@
+/* Asegura que el fondo se vea en el editor aunque no haya un valor explícito */
+.editor-styles-wrapper .apd-cta-block {
+	background-color: var(--cta-bg, #D50032);
+}

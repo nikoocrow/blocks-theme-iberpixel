@@ -1,0 +1,32 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Build
+build/
+dist/
+
+# Entorno local
+.env
+.env.*
+*.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+
+# WordPress
+wp-content/uploads/
+*.sql
+*.zip

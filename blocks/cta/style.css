@@ -1,0 +1,84 @@
+/* ── Sección ── */
+.apd-cta-block {
+	padding: 96px 0;
+	background-color: var(--cta-bg, #D50032);
+	text-align: center;
+}
+
+/* ── Contenedor ── */
+.apd-cta-block .apd-container {
+	max-width: 1200px;
+	margin-inline: auto;
+	padding-inline: 24px;
+}
+
+/* ── Inner ── */
+.apd-cta__inner {
+	max-width: 680px;
+	margin-inline: auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 28px;
+}
+
+/* ── Título ── */
+.apd-cta__title {
+	font-family: "Inter", system-ui, sans-serif;
+	font-weight: 800;
+	font-size: clamp(28px, 4vw, 48px);
+	line-height: 1.1;
+	color: #ffffff;
+	margin: 0;
+}
+
+/* ── Texto ── */
+.apd-cta__text {
+	font-family: "Inter", system-ui, sans-serif;
+	font-weight: 400;
+	font-size: 18px;
+	line-height: 1.65;
+	color: rgba(255, 255, 255, 0.9);
+	margin: 0;
+}
+
+/* ── Botón blanco ── */
+.apd-btn--white {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 36px;
+	height: 52px;
+	border-radius: 999px;
+	font-family: "Inter", system-ui, sans-serif;
+	font-weight: 700;
+	font-size: 16px;
+	line-height: 1;
+	text-decoration: none;
+	cursor: pointer;
+	background-color: #ffffff;
+	color: var(--cta-bg, #D50032);
+	border: 2px solid #ffffff;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.apd-btn--white:hover {
+	background-color: transparent;
+	color: #ffffff;
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+	.apd-cta-block {
+		padding: 64px 0;
+	}
+
+	.apd-cta__inner {
+		gap: 20px;
+	}
+
+	.apd-btn--white {
+		width: 100%;
+		max-width: 320px;
+	}
+}

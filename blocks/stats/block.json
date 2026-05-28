@@ -1,0 +1,52 @@
+{
+    "apiVersion": 2,
+    "name": "apd-nikocrow-blocks/stats",
+    "title": "APD Estadísticas",
+    "description": "Muestra las estadísticas de campaña editables desde ACF.",
+    "category": "apd-bloques",
+    "icon": "chart-bar",
+    "keywords": [ "stats", "estadísticas", "datos", "acf" ],
+    "supports": {
+        "align": [ "full", "wide" ],
+        "html": false,
+        "anchor": true
+    },
+    "attributes": {
+        "titulo_seccion": {
+            "type": "string",
+            "default": "La Realidad Invisible"
+        },
+        "subtitulo": {
+            "type": "string",
+            "default": "Las cardiopatías congénitas no se curan. Se viven toda la vida."
+        },
+        "parrafo": {
+            "type": "string",
+            "default": "Muchas cardiopatías congénitas no muestran señales externas. Por eso su impacto queda fuera del foco. Lo que no se conoce, no se comprende. Y lo que no se comprende, no se apoya."
+        },
+        "btn1Label": {
+            "type": "string",
+            "default": "Conocer el Estudio"
+        },
+        "btn1Url": {
+            "type": "string",
+            "default": "#estudio"
+        },
+        "btn2Label": {
+            "type": "string",
+            "default": "Ayudanos a Visibilizar"
+        },
+        "btn2Url": {
+            "type": "string",
+            "default": "#visibilizar"
+        }
+    },
+    "usesContext": [ "postId", "postType" ],
+    "example": {},
+    "textdomain": "apd-nikocrow-blocks",
+    "render": "file:./render.php",
+    "editorScript": "file:./editor.js",
+    "viewScript": "file:./animation.js",
+    "style": "file:./style.css",
+    "editorStyle": "file:./editor.css"
+}

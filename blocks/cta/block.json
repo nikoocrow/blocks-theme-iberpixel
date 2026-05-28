@@ -1,0 +1,47 @@
+{
+    "apiVersion": 2,
+    "name": "apd-nikocrow-blocks/cta",
+    "title": "APD CTA",
+    "description": "Sección de cierre con llamada a la acción sobre fondo primario.",
+    "category": "apd-bloques",
+    "icon": "megaphone",
+    "keywords": [ "cta", "llamada", "acción", "dona", "apd" ],
+    "supports": {
+        "align": [ "full", "wide" ],
+        "html": false,
+        "anchor": true
+    },
+    "attributes": {
+        "titulo": {
+            "type": "string",
+            "default": "Ayúdanos a visibilizar"
+        },
+        "texto": {
+            "type": "string",
+            "default": "Tu donación permite que más familias reciban apoyo, investigación y acompañamiento."
+        },
+        "btnLabel": {
+            "type": "string",
+            "default": "Dona ahora"
+        },
+        "btnUrl": {
+            "type": "string",
+            "default": "#dona"
+        },
+        "bgColor": {
+            "type": "string",
+            "default": "#D50032"
+        }
+    },
+    "example": {
+        "attributes": {
+            "titulo": "Ayúdanos a visibilizar",
+            "texto": "Tu donación marca la diferencia."
+        }
+    },
+    "textdomain": "apd-nikocrow-blocks",
+    "render": "file:./render.php",
+    "editorScript": "file:./editor.js",
+    "style": "file:./style.css",
+    "editorStyle": "file:./editor.css"
+}

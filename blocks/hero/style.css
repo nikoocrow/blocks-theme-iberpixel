@@ -1,0 +1,231 @@
+/* ── Botón base ── */
+.apd-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 32px;
+	height: 48px;
+	border-radius: 999px;
+	font-family: "Inter", system-ui, sans-serif;
+	font-weight: 700;
+	font-size: 14px;
+	line-height: 1;
+	text-decoration: none;
+	cursor: pointer;
+	transition: opacity 0.2s ease;
+	border: none;
+}
+
+.apd-btn:hover {
+	opacity: 0.85;
+	text-decoration: none;
+}
+
+.apd-btn--primary {
+	background-color: var(--apd-primary, #D50032);
+	color: #ffffff;
+}
+
+/* ── Wrapper principal ── */
+.apd-hero-block {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+/* ── Media wrap ── */
+.apd-hero-block__media-wrap {
+	position: relative;
+	min-height: 580px;
+	overflow: hidden;
+	display: flex;
+	align-items: stretch;
+	background-color: #2a2a2a;
+}
+
+/* Fondo imagen */
+.apd-hero-block__bg {
+	position: absolute;
+	inset: 0;
+	background-size: cover;
+	background-position: center top;
+	background-repeat: no-repeat;
+}
+
+/* Fondo video */
+.apd-hero-block__video {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center top;
+}
+
+/* Fondo YouTube */
+.apd-hero-block__youtube-wrap {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	pointer-events: none;
+}
+
+.apd-hero-block__youtube {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	/* Mantiene aspecto 16:9 cubriendo el contenedor */
+	width: 177.78vh;
+	height: 56.25vw;
+	min-width: 100%;
+	min-height: 100%;
+	border: 0;
+}
+
+/* Overlay oscuro ajustable */
+.apd-hero-block__overlay {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	pointer-events: none;
+}
+
+/* Contenido sobre el fondo */
+.apd-hero-block__content {
+	position: relative;
+	z-index: 2;
+	display: grid;
+	grid-template-columns: 55% 45%;
+	width: 100%;
+	max-width: 1440px;
+	margin-inline: auto;
+	padding: 64px;
+	gap: 32px;
+	align-items: center;
+}
+
+/* Columna izquierda: texto */
+.apd-hero-block__text {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.apd-hero-block__titulo {
+	font-family: "Inter", system-ui, sans-serif;
+	font-weight: 700;
+	font-size: clamp(36px, 5vw, 64px);
+	line-height: 1;
+	letter-spacing: 0;
+	color: #ffffff;
+	margin: 0;
+}
+
+.apd-hero-block__subtitulo {
+	font-family: "Inter", system-ui, sans-serif;
+	font-weight: 700;
+	font-size: 24px;
+	line-height: 1;
+	letter-spacing: 0;
+	color: #ffffff;
+	margin: 0;
+}
+
+.apd-hero-block__parrafo {
+	font-family: "Inter", system-ui, sans-serif;
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 1.5;
+	letter-spacing: 0;
+	color: rgba(255, 255, 255, 0.9);
+	margin: 0;
+	max-width: 520px;
+}
+
+/* Columna derecha: PNG decorativo */
+.apd-hero-block__deco {
+	display: flex;
+	justify-content: flex-end;
+	align-items: flex-start;
+}
+
+.apd-hero-block__deco-img {
+	max-width: 320px;
+	width: 100%;
+	height: auto;
+}
+
+/* ── Barra inferior ── */
+.apd-hero-block__bar {
+	position: relative;
+	width: 100%;
+	padding: 28px 64px 52px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+/* Curva blanca decorativa */
+.apd-hero-block__bar::after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	height: 40px;
+	background: #ffffff;
+	clip-path: ellipse(55% 100% at 50% 100%);
+	pointer-events: none;
+}
+
+.apd-hero-block__bar-inner {
+	display: flex;
+	justify-content: center;
+}
+
+.apd-hero-block__btn {
+	min-width: 200px;
+	height: 48px;
+	font-size: 16px;
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+	.apd-hero-block__media-wrap {
+		min-height: auto;
+	}
+
+	.apd-hero-block__content {
+		grid-template-columns: 1fr;
+		padding: 40px 16px;
+		gap: 24px;
+		text-align: center;
+	}
+
+	.apd-hero-block__deco {
+		order: -1;
+		justify-content: center;
+	}
+
+	.apd-hero-block__deco-img {
+		max-width: 220px;
+	}
+
+	.apd-hero-block__titulo {
+		font-size: 36px;
+	}
+
+	.apd-hero-block__parrafo {
+		max-width: 100%;
+	}
+
+	.apd-hero-block__bar {
+		padding: 20px 16px 44px;
+	}
+
+	.apd-hero-block__btn {
+		width: 100%;
+		max-width: 320px;
+	}
+}

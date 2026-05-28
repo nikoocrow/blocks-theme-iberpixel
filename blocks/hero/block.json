@@ -1,0 +1,69 @@
+{
+    "apiVersion": 2,
+    "name": "apd-nikocrow-blocks/hero",
+    "title": "APD Hero",
+    "description": "Sección hero con imagen o video de fondo, overlay ajustable, título, subtítulo, párrafo, imagen decorativa PNG y botón CTA.",
+    "category": "apd-bloques",
+    "icon": "cover-image",
+    "keywords": [ "hero", "portada", "apd", "campaña" ],
+    "supports": {
+        "align": [ "full", "wide" ],
+        "html": false,
+        "anchor": true
+    },
+    "attributes": {
+        "titulo": {
+            "type": "string",
+            "default": "Hay realidades que no se ven. Pero están ahí."
+        },
+        "subtitulo": {
+            "type": "string",
+            "default": "Este 14F, visibilizamos las cardiopatías congénitas y movilizamos apoyo real para miles de familias."
+        },
+        "parrafo": {
+            "type": "string",
+            "default": "Las cardiopatías congénitas son una realidad invisible. Con esta campaña, damos voz a quienes conviven con ellas y activamos a la sociedad para transformar visibilidad en apoyo."
+        },
+        "bgMediaUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "bgMediaType": {
+            "type": "string",
+            "default": "image",
+            "enum": [ "image", "youtube" ]
+        },
+        "overlayOpacity": {
+            "type": "number",
+            "default": 55
+        },
+        "logoDecorativoUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "btnLabel": {
+            "type": "string",
+            "default": "Dona Ahora"
+        },
+        "btnUrl": {
+            "type": "string",
+            "default": "#dona"
+        },
+        "barraColor": {
+            "type": "string",
+            "default": "#3A3A3A"
+        }
+    },
+    "example": {
+        "attributes": {
+            "titulo": "Hay realidades que no se ven. Pero están ahí.",
+            "subtitulo": "Este 14F, visibilizamos las cardiopatías congénitas.",
+            "bgMediaType": "image"
+        }
+    },
+    "textdomain": "apd-nikocrow-blocks",
+    "render": "file:./render.php",
+    "editorScript": "file:./editor.js",
+    "style": "file:./style.css",
+    "editorStyle": "file:./editor.css"
+}

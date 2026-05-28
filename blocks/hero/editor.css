@@ -1,0 +1,55 @@
+/* Estilos exclusivos del editor para el bloque APD Hero */
+
+.editor-styles-wrapper .apd-hero-block,
+.apd-hero-block--editor {
+	border: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+/* Fondo vacío (sin imagen seleccionada) */
+.apd-hero-block__bg--empty {
+	background-color: #1a1a1a;
+	background-image: repeating-linear-gradient(
+		45deg,
+		transparent,
+		transparent 10px,
+		rgba(255,255,255,0.03) 10px,
+		rgba(255,255,255,0.03) 20px
+	);
+}
+
+/* Placeholder mostrado en el editor cuando no hay fondo configurado */
+.apd-hero-block__editor-placeholder {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	min-height: 220px;
+	padding: 48px 24px;
+	background: #2a2a2a;
+	text-align: center;
+}
+
+.apd-hero-block__editor-placeholder .dashicons {
+	font-size: 48px;
+	width: 48px;
+	height: 48px;
+	color: rgba(255, 255, 255, 0.35);
+}
+
+.apd-hero-block__editor-placeholder p {
+	color: rgba(255, 255, 255, 0.55);
+	font-size: 13px;
+	margin: 0;
+	font-style: italic;
+}
+
+.apd-hero-block__editor-placeholder h2 {
+	color: #ffffff;
+	font-family: "Inter", system-ui, sans-serif;
+	font-size: clamp(24px, 3vw, 40px);
+	font-weight: 700;
+	line-height: 1.1;
+	margin: 0;
+	max-width: 600px;
+}
